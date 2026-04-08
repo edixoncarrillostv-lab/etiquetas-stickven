@@ -12,6 +12,7 @@ import { Textarea } from "@/components/ui/textarea";
 import { Form, FormControl, FormField, FormItem, FormLabel, FormMessage } from "@/components/ui/form";
 import { useToast } from "@/hooks/use-toast";
 import logoPath from "@assets/LOGOO_1775655652472.png";
+import webImagePath from "@assets/IMAGEN_PARA_LA_WEB_1775657391568.jpeg";
 
 const quoteSchema = z.object({
   projectName: z.string().min(2, "El nombre del proyecto o empresa es requerido"),
@@ -127,7 +128,7 @@ export default function Home() {
       <section id="hero" className="relative min-h-screen flex items-center overflow-hidden">
         <div className="absolute inset-0 z-0 bg-primary">
           <div className="absolute inset-0 bg-gradient-to-br from-[#0d1456] via-primary to-[#1a2a9e]" />
-          <div className="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1565793298595-6a879b1d9492?q=80&w=2071&auto=format&fit=crop')] bg-cover bg-center opacity-8 mix-blend-overlay" />
+          <div className="absolute inset-0 bg-cover bg-center opacity-15 mix-blend-overlay" style={{ backgroundImage: `url(${webImagePath})` }} />
           <div className="absolute inset-0" style={{background: "radial-gradient(ellipse at 70% 50%, rgba(255,255,255,0.04) 0%, transparent 60%)"}} />
         </div>
 
@@ -216,8 +217,8 @@ export default function Home() {
             <div className="relative">
               <div className="aspect-square rounded-3xl overflow-hidden shadow-2xl">
                 <img
-                  src="https://images.unsplash.com/photo-1566274360959-b6a09ef9f2db?q=80&w=2070&auto=format&fit=crop"
-                  alt="Rollos de polipropileno industrial"
+                  src={webImagePath}
+                  alt="Rollos de etiquetas BOPP industriales Stickven"
                   className="object-cover w-full h-full"
                 />
                 <div className="absolute inset-0 bg-primary/10 mix-blend-multiply" />
