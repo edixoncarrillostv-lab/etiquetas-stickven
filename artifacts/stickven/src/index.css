@@ -1,3 +1,4 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800;900&display=swap');
 @import "tailwindcss";
 @import "tw-animate-css";
 @plugin "@tailwindcss/typography";
@@ -78,52 +79,52 @@
   --elevate-1: rgba(0,0,0, .03);
   --elevate-2: rgba(0,0,0, .08);
 
-  --background: 210 20% 98%;
-  --foreground: 212 61% 15%;
+  --background: 0 0% 100%;
+  --foreground: 234 72% 12%;
 
-  --border: 210 16% 82%;
+  --border: 220 14% 88%;
 
   --card: 0 0% 100%;
-  --card-foreground: 212 61% 15%;
-  --card-border: 210 16% 82%;
+  --card-foreground: 234 72% 12%;
+  --card-border: 220 14% 88%;
 
-  --sidebar: 212 61% 15%;
+  --sidebar: 234 72% 25%;
   --sidebar-foreground: 0 0% 100%;
-  --sidebar-border: 212 61% 20%;
-  --sidebar-primary: 210 100% 50%;
+  --sidebar-border: 234 72% 20%;
+  --sidebar-primary: 234 72% 25%;
   --sidebar-primary-foreground: 0 0% 100%;
-  --sidebar-accent: 212 61% 20%;
+  --sidebar-accent: 234 72% 20%;
   --sidebar-accent-foreground: 0 0% 100%;
-  --sidebar-ring: 210 100% 50%;
+  --sidebar-ring: 234 72% 25%;
 
   --popover: 0 0% 100%;
-  --popover-foreground: 212 61% 15%;
-  --popover-border: 210 16% 82%;
+  --popover-foreground: 234 72% 12%;
+  --popover-border: 220 14% 88%;
 
-  --primary: 212 61% 15%;
+  --primary: 234 72% 25%;
   --primary-foreground: 0 0% 100%;
 
-  --secondary: 210 16% 82%;
-  --secondary-foreground: 212 61% 15%;
+  --secondary: 220 14% 93%;
+  --secondary-foreground: 234 72% 25%;
 
-  --muted: 210 20% 90%;
-  --muted-foreground: 212 20% 40%;
+  --muted: 220 14% 95%;
+  --muted-foreground: 220 10% 45%;
 
-  --accent: 210 20% 90%;
-  --accent-foreground: 212 61% 15%;
+  --accent: 220 14% 93%;
+  --accent-foreground: 234 72% 25%;
 
   --destructive: 0 84% 60%;
   --destructive-foreground: 0 0% 100%;
 
-  --input: 210 16% 82%;
-  --ring: 212 61% 15%;
-  --chart-1: 212 61% 15%;
-  --chart-2: 210 16% 82%;
-  --chart-3: 210 20% 90%;
-  --chart-4: 212 20% 40%;
-  --chart-5: 210 100% 50%;
+  --input: 220 14% 88%;
+  --ring: 234 72% 25%;
+  --chart-1: 234 72% 25%;
+  --chart-2: 220 14% 70%;
+  --chart-3: 220 14% 93%;
+  --chart-4: 220 10% 45%;
+  --chart-5: 234 72% 45%;
 
-  --app-font-sans: 'Inter', sans-serif;
+  --app-font-sans: 'Montserrat', sans-serif;
   --app-font-serif: Georgia, serif;
   --app-font-mono: Menlo, monospace;
   --radius: .5rem; /* 8px */
