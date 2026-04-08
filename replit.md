@@ -16,6 +16,18 @@ pnpm workspace monorepo using TypeScript. Each package manages its own dependenc
 - **API codegen**: Orval (from OpenAPI spec)
 - **Build**: esbuild (CJS bundle)
 
+## Artifacts
+
+### Stickven Landing Page (`artifacts/stickven`)
+- **Type**: React + Vite (presentation-first, no backend)
+- **Purpose**: Professional landing page for Stickven G F C.A., a Venezuelan self-adhesive label manufacturer
+- **Preview Path**: `/`
+- **Sections**: Hero, About, Products (BOPP/Special Materials/Ribbons), Markets, Competitive Advantages, Quote Form, Footer
+- **Features**: Floating WhatsApp button, smooth scroll navigation, hover effects on product cards, responsive design
+- **Language**: Spanish
+- **Colors**: Deep corporate blue, white, metallic gray accents
+- **Dependencies**: React, Tailwind CSS, Lucide React, Framer Motion, react-hook-form, Zod
+
 ## Key Commands
 
 - `pnpm run typecheck` — full typecheck across all packages
