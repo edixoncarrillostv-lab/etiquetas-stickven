@@ -4,7 +4,7 @@ import { z } from "zod";
 import { zodResolver } from "@hookform/resolvers/zod";
 import {
   Package, Truck, Award, Zap, ShoppingCart, GlassWater, Pill,
-  CheckCircle2, Cpu, Palette, Sparkles, Layers, FlaskConical, Droplets, Star, ChevronRight
+  CheckCircle2, Cpu, Palette, Sparkles, Layers, FlaskConical, Droplets, Star, ChevronRight, MapPin, Mail, Phone
 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
@@ -27,7 +27,7 @@ type QuoteFormValues = z.infer<typeof quoteSchema>;
 function FloatingWhatsApp() {
   return (
     <a
-      href="https://wa.me/584121234567"
+      href="https://wa.me/584122574640?text=Hola%20Stickven,%20deseo%20una%20cotización"
       target="_blank"
       rel="noopener noreferrer"
       data-testid="button-whatsapp"
@@ -522,16 +522,18 @@ export default function Home() {
                   </p>
 
                   <div className="space-y-6">
-                    {[
-                      { label: "Ubicación", value: "Caracas, Venezuela" },
-                      { label: "Correo", value: "info@stickven.com" },
-                      { label: "WhatsApp", value: "+58 412 123 4567" },
-                    ].map((c) => (
-                      <div key={c.label}>
-                        <p className="text-xs text-white/40 font-semibold uppercase tracking-wider mb-1">{c.label}</p>
-                        <p className="font-semibold text-white text-sm">{c.value}</p>
-                      </div>
-                    ))}
+                    <div>
+                      <p className="text-xs text-white/40 font-semibold uppercase tracking-wider mb-1 flex items-center gap-1"><MapPin className="w-3 h-3" /> Dirección</p>
+                      <p className="font-semibold text-white text-sm leading-snug">Centro de Servicios Plaza La Boyera,<br />Nivel NE, Local NE3</p>
+                    </div>
+                    <div>
+                      <p className="text-xs text-white/40 font-semibold uppercase tracking-wider mb-1 flex items-center gap-1"><Mail className="w-3 h-3" /> Correo</p>
+                      <a href="mailto:ventas@stickven.com" className="font-semibold text-white text-sm hover:text-white/70 transition-colors">ventas@stickven.com</a>
+                    </div>
+                    <div>
+                      <p className="text-xs text-white/40 font-semibold uppercase tracking-wider mb-1 flex items-center gap-1"><Phone className="w-3 h-3" /> WhatsApp</p>
+                      <a href="https://wa.me/584122574640?text=Hola%20Stickven,%20deseo%20una%20cotización" target="_blank" rel="noopener noreferrer" className="font-semibold text-white text-sm hover:text-white/70 transition-colors">+58 412 257 4640</a>
+                    </div>
                   </div>
                 </div>
                 <div className="mt-10 pt-8 border-t border-white/15">
@@ -681,10 +683,19 @@ export default function Home() {
 
             <div>
               <h4 className="font-bold text-sm mb-4 uppercase tracking-wider text-white/60">Contacto</h4>
-              <ul className="space-y-2 text-white/50 text-sm">
-                <li>Caracas, Venezuela</li>
-                <li>info@stickven.com</li>
-                <li>+58 412 123 4567</li>
+              <ul className="space-y-3 text-sm">
+                <li className="flex items-start gap-2 text-white/60">
+                  <MapPin className="w-4 h-4 text-white/40 shrink-0 mt-0.5" />
+                  <span>Centro de Servicios Plaza La Boyera,<br />Nivel NE, Local NE3</span>
+                </li>
+                <li className="flex items-center gap-2">
+                  <Mail className="w-4 h-4 text-white/40 shrink-0" />
+                  <a href="mailto:ventas@stickven.com" className="text-white/60 hover:text-white transition-colors">ventas@stickven.com</a>
+                </li>
+                <li className="flex items-center gap-2">
+                  <Phone className="w-4 h-4 text-white/40 shrink-0" />
+                  <a href="https://wa.me/584122574640?text=Hola%20Stickven,%20deseo%20una%20cotización" target="_blank" rel="noopener noreferrer" className="text-white/60 hover:text-white transition-colors">+58 412 257 4640</a>
+                </li>
               </ul>
             </div>
           </div>
