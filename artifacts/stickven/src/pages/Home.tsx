@@ -120,7 +120,7 @@ export default function Home() {
       <section className="relative pt-32 pb-20 md:pt-48 md:pb-32 lg:min-h-[90vh] flex items-center overflow-hidden">
         <div className="absolute inset-0 z-0 bg-primary">
           <div className="absolute inset-0 bg-gradient-to-br from-primary via-primary/95 to-primary/80 mix-blend-multiply" />
-          <div className="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?q=80&w=2070&auto=format&fit=crop')] bg-cover bg-center opacity-10 grayscale mix-blend-overlay" />
+          <div className="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1565793298595-6a879b1d9492?q=80&w=2071&auto=format&fit=crop')] bg-cover bg-center opacity-10 grayscale mix-blend-overlay" />
         </div>
         
         <div className="container mx-auto px-6 relative z-10">
@@ -133,7 +133,7 @@ export default function Home() {
               Precisión industrial para marcas que <span className="text-secondary">destacan.</span>
             </h1>
             <p className="text-xl text-white/80 mb-10 max-w-2xl leading-relaxed">
-              Fabricación de etiquetas autoadhesivas de alta definición en materiales BOPP, papel glasé y térmico. Confianza, velocidad y calidad garantizada.
+              Fabricación de etiquetas autoadhesivas en BOPP (resistente al agua, aceites y refrigeración) y materiales térmicos. Soluciones de alta durabilidad para alimentos, licores y lubricantes.
             </p>
             <div className="flex flex-col sm:flex-row gap-4">
               <Button onClick={scrollToQuote} size="lg" className="rounded-full px-8 h-14 text-base bg-secondary text-primary hover:bg-secondary/90 transition-all duration-300 shadow-lg shadow-secondary/20">
@@ -152,12 +152,12 @@ export default function Home() {
         <div className="container mx-auto px-6">
           <div className="grid md:grid-cols-2 gap-16 items-center">
             <div>
-              <SectionHeading title="Stickven G F C.A." subtitle="Más que etiquetas, somos el rostro de su producto." />
+              <SectionHeading title="Stickven G F C.A." subtitle="Especialistas en etiquetas de alta durabilidad para la industria venezolana." />
               <p className="text-lg text-muted-foreground leading-relaxed mb-6">
-                Con años de experiencia en el mercado industrial venezolano, entendemos que una etiqueta no es solo un papel impreso. Es información crítica, es identidad de marca y es la primera impresión que el consumidor tiene de su producto.
+                Somos especialistas en etiquetas de alta durabilidad para las industrias de alimentos, licores y lubricantes. Entendemos que en estos sectores, una etiqueta debe resistir condiciones extremas: humedad, aceites, refrigeración y manipulación constante.
               </p>
               <p className="text-lg text-muted-foreground leading-relaxed mb-8">
-                Operamos con maquinaria de alta precisión para garantizar cortes perfectos, colores vibrantes y adhesivos que resisten las condiciones más exigentes.
+                Fabricamos sobre polipropileno biorientado (BOPP) con maquinaria de alta precisión, garantizando cortes perfectos, colores vibrantes y adhesivos de alto desempeño para los entornos más exigentes.
               </p>
               <div className="grid grid-cols-2 gap-6">
                 <div className="border border-border p-6 rounded-2xl bg-card">
@@ -172,7 +172,7 @@ export default function Home() {
             </div>
             <div className="relative">
               <div className="aspect-square rounded-3xl overflow-hidden shadow-2xl relative">
-                <img src="https://images.unsplash.com/photo-1587293852726-70cdb56c2866?q=80&w=2072&auto=format&fit=crop" alt="Industrial printing press" className="object-cover w-full h-full grayscale-[20%]" />
+                <img src="https://images.unsplash.com/photo-1566274360959-b6a09ef9f2db?q=80&w=2070&auto=format&fit=crop" alt="Rollos de polipropileno industrial" className="object-cover w-full h-full grayscale-[20%]" />
                 <div className="absolute inset-0 bg-primary/10 mix-blend-multiply" />
               </div>
               <div className="absolute -bottom-8 -left-8 bg-secondary p-8 rounded-2xl shadow-xl hidden md:block">
@@ -188,8 +188,8 @@ export default function Home() {
       <section id="productos" className="py-24 bg-muted/50 border-y border-border">
         <div className="container mx-auto px-6">
           <SectionHeading 
-            title="Nuestros Materiales" 
-            subtitle="Ofrecemos una amplia gama de sustratos y acabados para adaptarnos a las necesidades específicas de su industria." 
+            title="Nuestros Productos" 
+            subtitle="Especializados en BOPP y materiales térmicos de alta durabilidad para las industrias más exigentes de Venezuela." 
             className="text-center flex flex-col items-center" 
           />
           
@@ -202,7 +202,7 @@ export default function Home() {
                 <Package className="w-7 h-7" />
               </div>
               <h3 className="text-2xl font-bold text-primary mb-4">Etiquetas BOPP</h3>
-              <p className="text-muted-foreground mb-6">Polipropileno biorientado ideal para alta resistencia a la humedad y fricción.</p>
+              <p className="text-muted-foreground mb-6">Polipropileno biorientado: resistente al agua, aceites, grasas y refrigeración. Ideal para alimentos, licores y lubricantes.</p>
               <ul className="space-y-3">
                 {["Mate", "Brillante", "Metalizado", "Transparente"].map((item) => (
                   <li key={item} className="flex items-center gap-2 text-sm font-medium text-primary/80">
@@ -219,10 +219,10 @@ export default function Home() {
               <div className="w-14 h-14 rounded-xl bg-primary/5 flex items-center justify-center mb-6 text-primary group-hover:bg-primary group-hover:text-white transition-colors duration-300">
                 <Box className="w-7 h-7" />
               </div>
-              <h3 className="text-2xl font-bold text-primary mb-4">Materiales Especiales</h3>
-              <p className="text-muted-foreground mb-6">Soluciones para etiquetado promocional, térmico y de alta visibilidad.</p>
+              <h3 className="text-2xl font-bold text-primary mb-4">Etiquetas Térmicas</h3>
+              <p className="text-muted-foreground mb-6">Soluciones de impresión térmica directa y transferencia para logística, distribución y codificado en planta.</p>
               <ul className="space-y-3">
-                {["Papel Glasé", "Fluorescente", "Térmico Directo"].map((item) => (
+                {["Térmica Directa", "Transferencia Térmica", "Fluorescente"].map((item) => (
                   <li key={item} className="flex items-center gap-2 text-sm font-medium text-primary/80">
                     <CheckCircle2 className="w-4 h-4 text-secondary" /> {item}
                   </li>
@@ -237,8 +237,8 @@ export default function Home() {
               <div className="w-14 h-14 rounded-xl bg-primary/5 flex items-center justify-center mb-6 text-primary group-hover:bg-primary group-hover:text-white transition-colors duration-300">
                 <Factory className="w-7 h-7" />
               </div>
-              <h3 className="text-2xl font-bold text-primary mb-4">Insumos y Cintas</h3>
-              <p className="text-muted-foreground mb-6">Cintas Ribbon de transferencia térmica para impresión en planta.</p>
+              <h3 className="text-2xl font-bold text-primary mb-4">Insumos y Ribbons</h3>
+              <p className="text-muted-foreground mb-6">Cintas Ribbon de transferencia térmica compatibles con las principales impresoras industriales de planta.</p>
               <ul className="space-y-3">
                 {["Cinta Cera", "Cinta Resina", "Cinta Mixta"].map((item) => (
                   <li key={item} className="flex items-center gap-2 text-sm font-medium text-primary/80">
@@ -446,7 +446,7 @@ export default function Home() {
                 <span className="text-2xl font-bold tracking-tight">Stickven</span>
               </div>
               <p className="text-white/60 max-w-md mb-6 leading-relaxed">
-                Expertos en Soluciones de Etiquetado Industrial. Fabricación de etiquetas autoadhesivas de alta calidad para el mercado venezolano.
+                Especialistas en etiquetas BOPP de alta durabilidad para las industrias de alimentos, licores y lubricantes en Venezuela.
               </p>
             </div>
             
