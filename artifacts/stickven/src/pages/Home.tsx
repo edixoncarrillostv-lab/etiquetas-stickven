@@ -250,11 +250,11 @@ export default function Home() {
                 <div className="w-13 h-13 rounded-xl bg-primary/8 flex items-center justify-center mb-6 text-primary group-hover:bg-primary group-hover:text-white transition-colors duration-300">
                   <Layers className="w-6 h-6" />
                 </div>
-                <h3 className="text-xl font-bold text-primary mb-2">Etiquetas BOPP</h3>
+                <h3 className="text-xl font-bold text-primary mb-2">Etiquetas</h3>
                 <p className="text-sm text-muted-foreground mb-5 leading-relaxed">Polipropileno biorientado: resistente al agua, aceites, grasas y refrigeración.</p>
                 <p className="text-xs font-semibold text-primary/60 uppercase tracking-wider mb-3">Sustratos</p>
                 <ul className="space-y-2 mb-5">
-                  {["Polipropileno Blanco", "Polipropileno Transparente", "Polipropileno Metalizado"].map((item) => (
+                  {["Polipropileno Blanco", "Polipropileno Transparente", "Polipropileno Metalizado", "Material Litho"].map((item) => (
                     <li key={item} className="flex items-center gap-2 text-sm text-foreground/80">
                       <CheckCircle2 className="w-4 h-4 text-primary shrink-0" /> {item}
                     </li>
@@ -262,7 +262,7 @@ export default function Home() {
                 </ul>
                 <p className="text-xs font-semibold text-primary/60 uppercase tracking-wider mb-3">Acabados</p>
                 <ul className="space-y-2">
-                  {["Laminado Mate", "Laminado Brillante"].map((item) => (
+                  {["Laminado Mate", "Laminado Brillante", "Barniz UV"].map((item) => (
                     <li key={item} className="flex items-center gap-2 text-sm text-foreground/80">
                       <CheckCircle2 className="w-4 h-4 text-primary shrink-0" /> {item}
                     </li>
@@ -379,7 +379,7 @@ export default function Home() {
               <div className="absolute top-4 right-4">
                 <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-amber-400/20 border border-amber-400/40 text-amber-300 text-xs font-bold uppercase tracking-wider">
                   <span className="w-1.5 h-1.5 rounded-full bg-amber-400 animate-pulse" />
-                  Próximamente — Agosto
+                  Próximamente — Finales de 2026
                 </span>
               </div>
               <div className="flex items-start gap-4 mb-6">
@@ -398,8 +398,7 @@ export default function Home() {
                 {[
                   "8 colores + barniz UV en línea",
                   "Curado instantáneo UV LED",
-                  "Impresión en Film y Cartón",
-                  "Empaques de medicinas y etiquetas farmacéuticas",
+                  "Impresión en Film, Cartón y Autoadhesivo",
                 ].map((f) => (
                   <li key={f} className="flex items-center gap-2 text-sm text-white/80">
                     <CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0" /> {f}
@@ -416,7 +415,7 @@ export default function Home() {
                 </div>
                 <div>
                   <h3 className="text-xl font-bold text-white">Etiquetas Wrap Around</h3>
-                  <p className="text-white/50 text-sm">Alta Capacidad</p>
+                  <p className="text-white/50 text-sm">Etiquetado a Máquina</p>
                 </div>
               </div>
               <p className="text-white/70 leading-relaxed text-sm">
